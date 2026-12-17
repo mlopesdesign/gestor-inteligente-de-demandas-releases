@@ -1,0 +1,8 @@
+{
+  "applicationId": "app.mllopes.gestor",
+  "version": "0.2.53",
+  "notes": "v0.2.53 - atualizador no repositorio de distribuicao; janela normal 1280x960 centralizada.",
+  "resourcesURL": "https://github.com/mlopesdesign/gestor-inteligente-de-demandas-releases/releases/download/v0.2.53/resources.neu",
+  "sha256": "89D8F1FB2C56112906822E9D387B10C1810797685C7535919F32858F15F8E982",
+  "size": 6332435
+}
